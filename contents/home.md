@@ -1,6 +1,6 @@
 
 
-[![GrainRainAndy](https://img.shields.io/badge/GrainRainAndy-github-blue?logo=github)](https://github.com/GrainRainAndy)
+[![GrainRainRingo](https://img.shields.io/badge/GrainRainRingo-github-blue?logo=github)](https://github.com/GrainRainRingo)
 
 Given that my academic experience is still in its early stages, I chose to make this homepage more flexible and informal, while still reflecting my interests and skills :)
 

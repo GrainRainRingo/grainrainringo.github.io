@@ -16,7 +16,7 @@ This was an SRT (Student Research Training) project focused on small language mo
 
 I deployed models on **Android devices with Qualcomm Snapdragon processors**, collected runtime data, and profiled execution at the operator level. In particular, I investigated bottlenecks in operators such as convolution and attention, and analyzed execution efficiency across different hardware configurations.
 
-### Two-Stage Quantitative Trading Model with DeepLOB and XGBoost [[GitHub]](https://github.com/GrainRainAndy/BDMI-Quant)
+### Two-Stage Quantitative Trading Model with DeepLOB and XGBoost [[GitHub]](https://github.com/GrainRainRingo/BDMI-Quant)
 
 <p class="entry-meta"><time datetime="2025-12">December 2025</time> – <time datetime="2026-01">January 2026</time></p>
 
@@ -24,7 +24,7 @@ This project was part of the AI Quantitative Model Challenge and the Big Data an
 
 I designed a **two-stage DeepLOB + XGBoost model**, combining deep learning for temporal feature extraction with gradient-boosted trees for structured modeling. On the project dataset, the model achieved an **average PnL of 23.263 basis points (label_20)**, and the project placed **third in the competition**.
 
-### Intelligent Inspection System with Multi-Camera and UAV Collaboration Based on Computer Vision [[GitHub]](https://github.com/GrainRainAndy/SMSP-SmartMobileSensingPatrol)
+### Intelligent Inspection System with Multi-Camera and UAV Collaboration Based on Computer Vision [[GitHub]](https://github.com/GrainRainRingo/SMSP-SmartMobileSensingPatrol)
 
 <p class="entry-meta"><time datetime="2025-05">May 2025</time></p>
 
